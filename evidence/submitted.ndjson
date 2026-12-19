@@ -1,0 +1,7 @@
+{"hash":"0xbee0eb05b6df1c019cc4651cd9e574399a800027d40b983b04c1aa33eb767898","method":"deploy","args":[]}
+{"hash":"0x71e2e2cc8c102711e5222b2d952d2963e5fb0feaf8b327278bb6bef65bf1dc99","method":"inspect","args":["requests","2.32.3","cp312","0x45C914EB36D25217B3d9CeEC4F364D5E11198813"]}
+{"hash":"0xac7fc67559732ffa4cfec6da928de3ee90b6c8cf22f7e3bdabf51e77de3759bb","method":"approve","args":[1]}
+{"hash":"0x243f2b92b417b4b5a8e702611b246d5ea7f265bb5edaf279de176e5dd7f42ddc","method":"inspect","args":["ujson","5.10.0","cp312","0x45C914EB36D25217B3d9CeEC4F364D5E11198813"]}
+{"hash":"0x784bc6887c3c8c0c496ceb104fbae6ca31141636ab0c957d8899f1a103b11447","method":"approve","args":[2]}
+{"hash":"0x46ff6937ad7f13facfe95595777a5471e0e3928ff93a2d427d0dc4e38c17cdb3","method":"approve","args":[2]}
+{"hash":"0xdc79752956daf6c60de2fd95aa6ab7500424c809bd80baab8f035fd0f21ac1d7","method":"approve","args":[2]}

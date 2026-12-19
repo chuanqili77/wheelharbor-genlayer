@@ -1,0 +1,283 @@
+@import "./base.css";
+:root {
+  --ink: #101a1c;
+  --paper: #f8f7ef;
+  --radius: 5px;
+  --red: #ff582f;
+  color: var(--ink);
+  background: var(--paper);
+  font:
+    16px "Space Grotesk Variable",
+    sans-serif;
+}
+header,
+nav,
+header strong,
+.top,
+footer,
+.row,
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+header,
+.top,
+footer,
+.actions {
+  justify-content: space-between;
+}
+header {
+  border-bottom: 1px solid;
+  padding: 17px 6vw;
+}
+strong {
+  font-size: 24px;
+  letter-spacing: -1.4px;
+}
+header strong {
+  gap: 6px;
+}
+nav {
+  margin-left: auto;
+  margin-right: 2vw;
+}
+header button,
+.cta,
+.row {
+  font-weight: 650;
+}
+#wallet,
+.cta {
+  background: var(--ink);
+  color: white;
+  padding: 13px 19px;
+  border-radius: 5px;
+}
+#wallet:hover,
+.cta:hover {
+  background: #29424a;
+}
+main {
+  max-width: 1330px;
+  margin: auto;
+  padding: 28px 5vw;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  align-items: center;
+  background:
+    linear-gradient(90deg, #ff6238 27%, transparent),
+    linear-gradient(#61290529 1px, transparent 1px),
+    linear-gradient(90deg, #61290529 1px, transparent 1px), #ff8350;
+  background-size:
+    auto,
+    31px 31px,
+    31px 31px,
+    auto;
+  border: 1.5px solid;
+  border-radius: 10px;
+  padding: 34px 3.3vw;
+  overflow: hidden;
+}
+.meter,
+small,
+footer,
+.badge,
+.tag,
+code {
+  font:
+    12px "IBM Plex Mono",
+    monospace;
+  letter-spacing: 0.035em;
+}
+h1 {
+  font-size: clamp(55px, 6vw, 89px);
+  line-height: 0.94;
+  letter-spacing: -0.078em;
+  margin: 20px 0;
+}
+h1 span {
+  color: white;
+}
+p {
+  line-height: 1.48;
+}
+.hero p {
+  margin-bottom: 21px;
+  font-weight: 550;
+}
+#crane {
+  width: 100%;
+  max-height: 350px;
+  overflow: visible;
+}
+#stack g {
+  cursor: pointer;
+  transition: translate 0.25s;
+}
+#stack g:hover,
+#stack g.active {
+  translate: 0 -10px;
+}
+.work {
+  margin: 33px 0;
+}
+.top {
+  margin-bottom: 18px;
+}
+h2 {
+  font-size: 35px;
+  letter-spacing: -1.7px;
+  overflow-wrap: anywhere;
+}
+#refresh {
+  font-size: 26px;
+  border: 1px solid;
+  border-radius: 100%;
+  width: 44px;
+  height: 44px;
+  flex: none;
+}
+#matrix {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.tile {
+  text-align: left;
+  border: 1px solid #c6c8bf;
+  border-radius: 7px;
+  padding: 18px;
+  min-width: 0;
+  background: #fffdf7;
+}
+.tile.selected {
+  border-color: #111;
+  box-shadow: 0 3px 0;
+}
+.tile b {
+  font-size: 19px;
+  display: block;
+  margin: 12px 0 4px;
+}
+.tile small {
+  color: #47565c;
+}
+.badge {
+  padding: 4px 7px;
+  background: #cef1c1;
+  color: #18411f;
+  border-radius: 4px;
+  float: right;
+}
+.bad {
+  background: #ffddd1;
+  color: #8d301b;
+}
+#detail {
+  margin: 18px 0;
+  background: #172125;
+  color: #fff;
+  padding: 23px;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+#detail code {
+  display: block;
+  color: #c2e4e8;
+  margin: 8px 0;
+}
+#detail .cta {
+  background: #ff7a4e;
+  color: black;
+}
+.actions {
+  border-top: 1px solid #ffffff35;
+  margin-top: 16px;
+  padding-top: 16px;
+  flex-wrap: wrap;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  text-align: left;
+  width: 100%;
+  padding: 15px 0;
+  border-bottom: 1px solid #ccc;
+}
+.row:hover {
+  color: #b23200;
+}
+footer {
+  border-top: 1px solid #ccc;
+  padding: 18px 0;
+  flex-wrap: wrap;
+}
+dialog p {
+  line-height: 1.6;
+}
+@media (max-width: 750px) {
+  header {
+    padding: 15px 4%;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  header strong {
+    font-size: 20px;
+  }
+  nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+  }
+  #wallet {
+    padding: 10px;
+    font-size: 14px;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 24px 20px 8px;
+  }
+  #crane {
+    margin-top: 8px;
+    height: 188px;
+  }
+  h1 {
+    font-size: 54px;
+  }
+  .hero p {
+    font-size: 14px;
+  }
+  .meter {
+    font-size: 10px;
+  }
+  main {
+    padding-top: 16px;
+  }
+  #matrix {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .tile {
+    padding: 12px;
+  }
+  .tile b {
+    display: inline;
+    margin: 0 12px;
+  }
+  .tile small {
+    display: block;
+    margin: 4px 0;
+  }
+  .work {
+    margin-top: 20px;
+  }
+  h2 {
+    font-size: 26px;
+  }
+  #detail {
+    padding: 16px;
+  }
+}

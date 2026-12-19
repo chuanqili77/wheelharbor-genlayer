@@ -1,0 +1,27 @@
+{
+  "name": "wheelharbor-genlayer",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "vite build --base=./",
+    "dev": "vite",
+    "test": "python -m unittest discover -s tests",
+    "verify": "node scripts/run.mjs --verify",
+    "deploy": "node scripts/run.mjs"
+  },
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/space-grotesk": "5.3.1",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "genlayer-js": "2.0.0",
+    "viem": "2.58.6"
+  },
+  "private": true,
+  "devDependencies": {
+    "vite": "7.3.8"
+  },
+  "overrides": {
+    "ws": "8.23.1",
+    "cross-spawn": "7.1.2"
+  }
+}

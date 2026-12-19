@@ -1,0 +1,68 @@
+{
+  "mode": "Isolated Chromium build, in-memory SDK accounts",
+  "chain": 61999,
+  "receipts": [
+    {
+      "hash": "0xda3777d44c08b485139088d61d094d246ba13444867841d20b06b299cbe9a3e7",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "signer": "0x5A482eCbfA322B1CB0d43718A5f1159D9cF6daa5",
+      "target": "0x200692366f48e36525DB11812BCEFB24D4E8A606",
+      "state": {
+        "id": 3,
+        "owner": "0x5A482eCbfA322B1CB0d43718A5f1159D9cF6daa5",
+        "reviewer": "0xd077CB4DCE9fC2c8C17B3049768dcF7F45c11D07",
+        "name": "ujson",
+        "version": "5.10.0",
+        "abi": "cp311",
+        "files": [
+          [
+            "ujson-5.10.0-cp311-cp311-win_amd64.whl",
+            "f00ea7e00447918ee0eff2422c4add4c5752b1b60e88fcb3c067d4a21049a720"
+          ],
+          [
+            "ujson-5.10.0-cp311-cp311-macosx_11_0_arm64.whl",
+            "502bf475781e8167f0f9d0e41cd32879d120a524b22358e7f205294224c71126"
+          ],
+          [
+            "ujson-5.10.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+            "129e39af3a6d85b9c26d5577169c21d53821d8cf68e079060602e861c6e5da1b"
+          ]
+        ],
+        "status": "REVIEW"
+      }
+    },
+    {
+      "hash": "0x27ad91716157f099babdaf5f5c9b7add4f9e4534a79beabd1f2fd7937e4bb5e8",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "signer": "0xd077CB4DCE9fC2c8C17B3049768dcF7F45c11D07",
+      "target": "0x200692366f48e36525DB11812BCEFB24D4E8A606",
+      "state": {
+        "id": 3,
+        "owner": "0x5A482eCbfA322B1CB0d43718A5f1159D9cF6daa5",
+        "reviewer": "0xd077CB4DCE9fC2c8C17B3049768dcF7F45c11D07",
+        "name": "ujson",
+        "version": "5.10.0",
+        "abi": "cp311",
+        "files": [
+          [
+            "ujson-5.10.0-cp311-cp311-win_amd64.whl",
+            "f00ea7e00447918ee0eff2422c4add4c5752b1b60e88fcb3c067d4a21049a720"
+          ],
+          [
+            "ujson-5.10.0-cp311-cp311-macosx_11_0_arm64.whl",
+            "502bf475781e8167f0f9d0e41cd32879d120a524b22358e7f205294224c71126"
+          ],
+          [
+            "ujson-5.10.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+            "129e39af3a6d85b9c26d5577169c21d53821d8cf68e079060602e861c6e5da1b"
+          ]
+        ],
+        "status": "PINNED"
+      }
+    }
+  ]
+}
