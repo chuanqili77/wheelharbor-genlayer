@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>WheelHarbor · Native package clearance</title>
+    <script type="module" crossorigin src="./assets/index-uoXaa5cg.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CGrXztoj.css">
+  </head>
+  <body>
+    <header>
+      <strong
+        ><svg viewBox="0 0 40 40" width="36" aria-hidden="true">
+          <path
+            fill="#ff542a"
+            d="M0 6h9l6 19 5-14h5l4 13 5-18h6L31 35h-6l-4-12-5 12H9z"
+          /></svg
+        >WheelHarbor</strong
+      >
+      <nav>
+        <button id="history">Manifests</button
+        ><button id="guide">Protocol →</button>
+      </nav>
+      <button id="wallet">＋　Connect Wallet</button>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <span class="meter">●　STABLE STUDIONET　 /　 61999</span>
+          <h1>Ship across<br />platforms<span>.</span></h1>
+          <p>
+            Check native Python wheels on GenLayer.<br />Get a second signature.
+            Export verified hashes.
+          </p>
+          <button class="cta" id="new">Inspect release　 +</button>
+        </div>
+        <svg
+          id="crane"
+          viewBox="0 0 550 330"
+          role="img"
+          aria-label="Isometric cargo stack. Select a platform to inspect its wheel."
+        >
+          <defs>
+            <pattern
+              id="hatch"
+              width="8"
+              height="8"
+              patternUnits="userSpaceOnUse"
+            >
+              <path d="M0 0L8 8" stroke="#1c231c" stroke-width="2" />
+            </pattern>
+          </defs>
+          <g stroke="#111c1f" stroke-width="1.4" fill="none">
+            <path d="M8 220L280 326 539 209 273 107Z" fill="url(#hatch)" />
+            <path d="M44 213L275 303 503 203 272 114Z" fill="#ffe5c5" />
+            <path d="M105 110V34h62M429 52h61v52M48 249v32h55M430 280h65v-34" />
+            <path d="M27 148h28m-14-14v28M491 148h28m-14-14v28" />
+          </g>
+          <g id="stack"></g>
+        </svg>
+      </section>
+      <section class="work">
+        <div class="top">
+          <div>
+            <small>MANIFEST　/　<span id="number">··</span></small>
+            <h2 id="name">Reading PyPI manifests…</h2>
+          </div>
+          <button id="refresh" aria-label="Refresh">↻</button>
+        </div>
+        <div id="matrix"></div>
+        <div id="detail"></div>
+      </section>
+      <footer>
+        WH　 /　 GENLAYER　 <a id="contract" target="_blank">Contract →</a>
+        <button id="receipts">Validation receipts →</button>
+      </footer>
+    </main>
+    <dialog id="panel"></dialog>
+    <dialog id="inspect">
+      <form method="dialog"><button>×</button></form>
+      <h2>Inspect a release</h2>
+      <p>
+        Only native builds for all three targets can advance. Use a different
+        wallet for review.
+      </p>
+      <form id="package">
+        <label
+          >Normalized PyPI project<input
+            name="pkg"
+            required
+            pattern="[a-z0-9\-]+"
+            placeholder="ujson" /></label
+        ><label
+          >Exact release<input
+            required
+            name="version"
+            placeholder="5.10.0"
+            pattern="[0-9]+\.[0-9]+\.[0-9]+" /></label
+        ><label
+          >CPython<select name="abi">
+            <option>cp312</option>
+            <option>cp311</option>
+            <option>cp313</option>
+          </select></label
+        ><label
+          >Reviewer address<input
+            required
+            name="reviewer"
+            pattern="0x[a-fA-F0-9]{40}"
+            placeholder="0x…" /></label
+        ><button class="cta">Submit for inspection →</button>
+      </form>
+    </dialog>
+    <dialog id="walletBox"></dialog>
+    <aside id="notice" hidden></aside>
+    <button hidden id="retry">Retry</button>
+  </body>
+</html>
